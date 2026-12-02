@@ -57,7 +57,7 @@ location:  Türkiye
 - **[Berke-aras.github.io](https://github.com/Berke-aras/Berke-aras.github.io)** — my portfolio as a cozy pixel-art room in Three.js ([berke-aras.github.io](https://berke-aras.github.io))
 - **[turkanime-arsiv](https://github.com/Berke-aras/turkanime-arsiv)** — static, serverless archive of 6100+ Turkish-subbed anime from the closed turkanime.tv ([live](https://berke-aras.github.io/turkanime-arsiv/))
 - **[AnythingVideoDowloader](https://github.com/Berke-aras/AnythingVideoDowloader)** — in-browser video/audio downloader; HLS/DASH merging & conversion via WebAssembly
-- **[berke-chatmate-pro](https://github.com/Berke-aras/berke-chatmate-pro)** — VS Code sidebar chat for any OpenAI-compatible API
+- **[HUCON](https://github.com/Berke-aras/HUCON)** — official website for HUCON'26 "Mystic Tale" event ([hucon.com.tr](https://hucon.com.tr))
 - **[AnimeFansub-Dizi-Film-Platformu](https://github.com/Berke-aras/AnimeFansub-Dizi-Film-Platformu)** — fansub streaming platform with admin panel ([humat.fun](https://humat.fun))
 - **[animetierlist](https://github.com/Berke-aras/animetierlist)** — drag-and-drop anime tier list builder ([live](https://berke-aras.github.io/animetierlist/))
 
