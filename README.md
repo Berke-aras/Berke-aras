@@ -52,16 +52,19 @@ location:  Türkiye
 
 ### `❯` projects
 
-- **[turkanime-arsiv](https://github.com/Berke-aras/turkanime-arsiv)** — static, serverless archive of 6100+ Turkish-subbed anime from the closed turkanime.tv
+- **[netsinav](https://github.com/Berke-aras/netsinav)** — no-install mock exam platform: optical form reading with a phone camera, online exams, net/score and learning-outcome reports ([live](https://berke-aras.github.io/netsinav/))
+- **[kelebek-sinav](https://github.com/Berke-aras/kelebek-sinav)** — "butterfly" exam seating planner that builds mixed seating plans from e-Okul class lists; web + Windows app ([live](https://berke-aras.github.io/kelebek-sinav/))
+- **[Berke-aras.github.io](https://github.com/Berke-aras/Berke-aras.github.io)** — my portfolio as a cozy pixel-art room in Three.js ([berke-aras.github.io](https://berke-aras.github.io))
+- **[turkanime-arsiv](https://github.com/Berke-aras/turkanime-arsiv)** — static, serverless archive of 6100+ Turkish-subbed anime from the closed turkanime.tv ([live](https://berke-aras.github.io/turkanime-arsiv/))
 - **[AnythingVideoDowloader](https://github.com/Berke-aras/AnythingVideoDowloader)** — in-browser video/audio downloader; HLS/DASH merging & conversion via WebAssembly
 - **[berke-chatmate-pro](https://github.com/Berke-aras/berke-chatmate-pro)** — VS Code sidebar chat for any OpenAI-compatible API
 - **[AnimeFansub-Dizi-Film-Platformu](https://github.com/Berke-aras/AnimeFansub-Dizi-Film-Platformu)** — fansub streaming platform with admin panel ([humat.fun](https://humat.fun))
-- **[HuconAnimeOdulleri](https://github.com/Berke-aras/HuconAnimeOdulleri)** — anime awards voting site
-- **[animetierlist](https://github.com/Berke-aras/animetierlist)** — drag-and-drop anime tier list builder
+- **[animetierlist](https://github.com/Berke-aras/animetierlist)** — drag-and-drop anime tier list builder ([live](https://berke-aras.github.io/animetierlist/))
 
 ---
 
 <p align="center">
+  <a href="https://berke-aras.github.io"><img src="https://img.shields.io/badge/portfolio-E04A22?style=for-the-badge&logo=githubpages&logoColor=white" alt="portfolio" /></a>
   <a href="https://github.com/Berke-aras"><img src="https://img.shields.io/badge/github-17130F?style=for-the-badge&logo=github&logoColor=white" alt="github" /></a>
 </p>
 
