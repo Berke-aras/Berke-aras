@@ -17,10 +17,15 @@
 
 ```yaml
 name:      Berke Arastaman
-role:      iOS developer · full-stack web
+role:      iOS & cross-platform app developer (macOS · Windows · Linux) · full-stack web & backend
 stack:     Swift · SwiftUI · TypeScript · React · Python
 education: B.Sc. Computer Education & Instructional Technologies — Hacettepe '26
-building:  iOS & macOS apps, education tools for teachers, browser utilities
+building:
+  - native iOS & macOS apps in SwiftUI
+  - desktop apps for Windows & Linux
+  - backends & REST APIs, scrapers and automation in Python
+  - education tools for teachers & schools (exam seating, optical form reading)
+  - web apps & browser utilities in TypeScript + React
 location:  Ankara, Türkiye
 status:    open to work
 ```
